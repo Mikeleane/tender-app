@@ -1,0 +1,262 @@
+{
+    "brand":  {
+                  "name":  "Imaginieur",
+                  "mode":  "DEMO",
+                  "primary_color_hex":  "#0B3B47",
+                  "accent_color_hex":  "#C7A04A",
+                  "neutral_hex":  "#111827",
+                  "font_primary":  "Helvetica",
+                  "wordmark":  "IMAGINIEUR",
+                  "disclaimer":  "DEMO CONTENT - for app testing only. Not an actual tender submission.",
+                  "logo_path":  "C:\\Users\\mikel\\OneDrive\\Documents\\GitHub\\tender-app\\public\\brand\\imaginieur-logo-white.png"
+              },
+    "tender":  {
+                   "tender_title":  "Simaisma Master Plan Doha, Qatar - Trump International Golf Club",
+                   "rfp_title":  "Request for Golf Course Irrigation Design Consultancy Services",
+                   "rfp_date":  "January 2026 (Rev 0)",
+                   "location":  "Doha, Qatar (approx. 40 km north of Doha; Simaisma coastal masterplan)",
+                   "project_type":  "New-build 18-hole private membership golf course + practice facilities",
+                   "climate":  "Arid desert; high temperatures; salinity considerations; limited water resources",
+                   "stakeholders":  {
+                                        "inviting_party":  "Dar Global",
+                                        "lead_design_consultant":  "Dar Al Handeesah",
+                                        "golf_course_architect":  "(re)GOLF (lead designer: Christian Lundin)",
+                                        "agronomist":  "To be appointed",
+                                        "landscape_consultant":  "To be appointed"
+                                    },
+                   "key_stats":  {
+                                     "total_plot_area_m2":  900604,
+                                     "golf_course_area_m2":  750000,
+                                     "turf_grass_area_m2":  27000,
+                                     "golf_course_length_m":  6415,
+                                     "golf_course_length_y":  7016,
+                                     "peak_irrigation_demand_m3_per_day":  4250
+                                 },
+                   "programme":  {
+                                     "stage_1_concept_weeks":  2,
+                                     "stage_2_detailed_weeks":  4,
+                                     "stage_3_tender_ifc_weeks":  1,
+                                     "stage_4_construction_growin_months":  12,
+                                     "notes":  "Programme excludes client review."
+                                 },
+                   "site_visits":  {
+                                       "included_visits":  5,
+                                       "min_days_each":  2,
+                                       "indicative":  [
+                                                          "Visit 1: Commencement of irrigation works and setting out",
+                                                          "Visit 2: Construction progress review",
+                                                          "Visit 3: Snagging/de-snagging and grow-in maintenance progress review",
+                                                          "Visit 4: Grow-in maintenance – progress review",
+                                                          "Visit 5: Commissioning, handover and close-out"
+                                                      ],
+                                       "additional_visits":  "Pre-approved; reimbursable on documentary evidence (economy airfare, local transport, accommodation)."
+                                   },
+                   "general_requirements":  [
+                                                "Include QA/QC compliance statement and deliverable compliance statement with all stage submissions.",
+                                                "Use a formal document control system (Procore) aligned with Employer procedures.",
+                                                "Provide editable documents/drawings for each stage: Word + PDF; AutoCAD 2025 DWG with bound Xrefs and plot/PDF."
+                                            ],
+                   "deliverables":  [
+                                        "Irrigation concept and detailed design information and documentation",
+                                        "Concept and detailed design reports",
+                                        "Performance specifications and requirements",
+                                        "Detailed irrigation drawings/specifications for min. three brands (e.g., Rain Bird, Toro, Hunter)",
+                                        "Bills of quantities and technical schedules",
+                                        "Tender information/documentation (min. three brands)",
+                                        "Issue for Construction (IFC) information/documentation",
+                                        "Commissioning and handover documentation",
+                                        "Staff training and operational manuals"
+                                    ],
+                   "evaluation_criteria":  [
+                                               "Relevant experience, technical capability and compliance",
+                                               "Proven experience and references",
+                                               "Strength and experience of proposed team",
+                                               "Understanding of the project and local conditions",
+                                               "Quality of proposed methodology and technical approach",
+                                               "Fee proposal and commercial competitiveness"
+                                           ]
+               },
+    "team":  [
+                 {
+                     "name":  "Amina El-Sayed",
+                     "role":  "Project Director / Irrigation Lead",
+                     "location":  "EU / MENA",
+                     "experience_years":  18,
+                     "highlights":  [
+                                        "Golf irrigation concept-to-IFC delivery",
+                                        "Water quality (salinity/TDS) design integration",
+                                        "Central control and monitoring strategy"
+                                    ],
+                     "certs":  [
+                                   "CEng (demo)",
+                                   "PMP (demo)"
+                               ],
+                     "availability":  "20% oversight / QA gates"
+                 },
+                 {
+                     "name":  "Ronan Walsh",
+                     "role":  "Senior Irrigation Designer",
+                     "location":  "EU",
+                     "experience_years":  12,
+                     "highlights":  [
+                                        "Pump, filtration and booster system layouts",
+                                        "Zoning/coverage optimisation for water efficiency",
+                                        "Construction phase support and commissioning"
+                                    ],
+                     "certs":  [
+                                   "Irrigation Assoc. Cert (demo)"
+                               ],
+                     "availability":  "60% delivery"
+                 },
+                 {
+                     "name":  "Leila Mansour",
+                     "role":  "CAD Lead (AutoCAD 2025 / deliverables)",
+                     "location":  "MENA",
+                     "experience_years":  10,
+                     "highlights":  [
+                                        "AutoCAD drawing standards, xref binding, plotting packs",
+                                        "IFC issue packs + revision control",
+                                        "Interface coordination with multi-consultant teams"
+                                    ],
+                     "certs":  [
+                                   "Autodesk ACP (demo)"
+                               ],
+                     "availability":  "40% delivery"
+                 }
+             ],
+    "case_studies":  [
+                         {
+                             "title":  "Coastal Golf Resort - Salinity \u0026 Efficiency Retrofit (DEMO)",
+                             "where":  "Coastal MENA",
+                             "when":  "2023–2024",
+                             "scope":  "Irrigation concept, detailed design, BoQ, contractor tender queries, commissioning support",
+                             "constraints":  [
+                                                 "High salinity source water",
+                                                 "Coastal winds",
+                                                 "Limited non-potable supply windows"
+                                             ],
+                             "solutions":  [
+                                               "Filtration + flushing strategy tailored to salinity risk",
+                                               "Zoning model aligned to microclimates and playability zones",
+                                               "Flow monitoring points + anomaly detection workflow"
+                                           ],
+                             "outcomes":  [
+                                              "Reduced peak demand through staged scheduling (measured by operator logs)",
+                                              "Improved uniformity on greens/tees after re-zoning (operator feedback)"
+                                          ],
+                             "reference":  "Client reference available on request (DEMO placeholder)"
+                         },
+                         {
+                             "title":  "New-Build 18-Hole Course - Fast-Track Delivery (DEMO)",
+                             "where":  "Desert climate (non-Qatar)",
+                             "when":  "2021–2022",
+                             "scope":  "Concept-to-IFC irrigation design, three-brand spec set, tender documentation",
+                             "constraints":  [
+                                                 "Extreme summer temperatures",
+                                                 "Construction sequencing with shaping/turf establishment"
+                                             ],
+                             "solutions":  [
+                                               "System resilience focus (redundant loops + maintainability)",
+                                               "Install sequencing guidance coordinated with earthworks",
+                                               "Commissioning checklists and training session plan"
+                                           ],
+                             "outcomes":  [
+                                              "IFC issued on schedule with controlled revisions",
+                                              "Training materials reduced operator onboarding time (site feedback)"
+                                          ],
+                             "reference":  "Lead consultant contact available (DEMO placeholder)"
+                         },
+                         {
+                             "title":  "Pump Station \u0026 Remote Monitoring Upgrade (DEMO)",
+                             "where":  "Urban golf club",
+                             "when":  "2020",
+                             "scope":  "Pump station performance spec, control system upgrade note, O\u0026M guidance",
+                             "constraints":  [
+                                                 "Downtime minimisation",
+                                                 "Legacy pipework constraints"
+                                             ],
+                             "solutions":  [
+                                               "Phased cutover plan to reduce downtime",
+                                               "Remote monitoring dashboard spec and alarm thresholds"
+                                           ],
+                             "outcomes":  [
+                                              "Reduced call-outs due to early alarm detection (operator logs)"
+                                          ],
+                             "reference":  "Operations manager reference available (DEMO placeholder)"
+                         }
+                     ],
+    "value_add":  [
+                      {
+                          "title":  "One-page Risk Register \u0026 Mitigation Plan",
+                          "category":  "Risk reduction",
+                          "included":  true,
+                          "why":  "Supports smoother delivery in arid/salinity-constrained settings.",
+                          "what":  [
+                                       "Top risks, mitigations, and data needed from client",
+                                       "Updated at each stage gate"
+                                   ]
+                      },
+                      {
+                          "title":  "Deliverables Matrix + File Naming Rules (Procore-ready)",
+                          "category":  "Quality / Compliance",
+                          "included":  true,
+                          "why":  "Makes review and document control faster for the Employer’s team.",
+                          "what":  [
+                                       "Stage-by-stage deliverables table",
+                                       "ZIP structure + manifest for uploads"
+                                   ]
+                      }
+                  ],
+    "checklist_template":  [
+                               {
+                                   "category":  "Admin",
+                                   "item":  "Cover letter (PDF + Word editable)",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Admin",
+                                   "item":  "Executive summary (PDF + Word editable)",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Technical",
+                                   "item":  "Methodology \u0026 approach",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Technical",
+                                   "item":  "Programme of services incl. site visits",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Team",
+                                   "item":  "Team structure + CVs",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Experience",
+                                   "item":  "Case studies + references",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Commercial",
+                                   "item":  "Fee schedule (Stages 1–4 + optional visit rate)",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Compliance",
+                                   "item":  "QA/QC compliance statement",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Compliance",
+                                   "item":  "Deliverable compliance statement",
+                                   "required":  true
+                               },
+                               {
+                                   "category":  "Compliance",
+                                   "item":  "Editable formats + AutoCAD 2025 DWG note",
+                                   "required":  true
+                               }
+                           ]
+}
