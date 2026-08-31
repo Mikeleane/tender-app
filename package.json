@@ -10,7 +10,10 @@
     "export:demo": "powershell -ExecutionPolicy Bypass -File scripts/export-demo.ps1"
   },
   "dependencies": {
+    "@thednp/dommatrix": "^3.0.2",
+    "adm-zip": "^0.5.16",
     "next": "16.1.6",
+    "pdf-parse": "^2.4.5",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "zod": "^4.3.6"

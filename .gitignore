@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Tender App local data
+/data/submissions/*
+/exports/*
+
+
+# Generated demo submissions
+/tools/demo-generator/tmp-submissions/
